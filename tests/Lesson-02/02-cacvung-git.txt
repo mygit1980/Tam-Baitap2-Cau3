@@ -1,0 +1,3 @@
+Bài tập buổi 2 - Cau 2:
+Hãy liệt kê các file theo từng vùng sau khi thao tác một loạt các lệnh sau:
+a.  3 files: file1, file2, file3

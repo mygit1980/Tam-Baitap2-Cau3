@@ -1,0 +1,18 @@
+Bài tập bài 2:
+Câu 1: Giải thích các câu lệnh:
+- git  init: dùng để khởi tạo một thư mục thành git repository, 
+tức là nói với Git rằng hãy theo dõi code trong thư mục này.
+Chỉ nên tạo một lần lúc tạo dự án mới. 
+- git add <file_name>: đưa 1 file vào vumgf staging. vidu: git add login.js
+- git add .: đưa các file vào staging.
+- git commit -m "mesage" vidu: git commit -m "đưa phiên bản hiện tại của login.js vào lần commit tiếp theo"
+
+
+Câu 2: Tạo file tets/leson-02/02-cacvung-git.txt để trả lời cho các câu hỏi sau:
+Trong một folder mới được tạo ra, thực hiện các lệnh sau:
+
+
+
+
+
+
